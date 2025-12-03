@@ -1,0 +1,76 @@
+.container {
+  width: 800px;
+  padding: 0px 350px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #f4f4f440;
+}
+
+tr:hover {
+  background-color: #0c351567;
+}
+
+button {
+  background-color: #b90404;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #e60000;
+}
+
+a {
+  text-decoration: none;
+  color: #08af24;
+  padding: 0 15px;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #64a00a;
+}
+
+.centered {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-flow: column nowrap;
+}
+.table-container {
+  overflow-x: auto;
+}
